@@ -1,0 +1,32 @@
+<MyGrid>:
+    name: name_1
+    email: email_1
+
+    GridLayout:
+        cols:1
+        size: root.width - 200, root.height - 200
+        pos: 100, 100
+
+        GridLayout:
+            cols:2
+
+            Label:
+                text: "Name: "
+            
+            TextInput:
+                id: name_1
+                multiline: False
+            
+            Label:
+                text: "Email: "
+            
+            TextInput:
+                id: email_1
+                multiline: False
+        
+        Button:
+            text: "Submit"
+            on_press: root.btn_submit()
+            
+
+            

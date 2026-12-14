@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# JavaScript
+node_modules/
+dist/
+build/
+coverage/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Local databases and user data
+*.sqlite3
+*.db
+Kivy-tutorial/GUI/users.txt
+
+# C++ build output
+*.exe
+*.o
+*.obj
+*.layout
+*.depend
+bin/
+obj/
