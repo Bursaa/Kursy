@@ -25,14 +25,3 @@ Skrypty wymagają osobnego środowiska Pythona; zależności obejmują TensorFlo
 NumPy oraz odpowiednio matplotlib lub `keras-preprocessing`. Zestawy danych
 mogą zostać pobrane z internetu. Starsze przykłady mogą wymagać dobrania
 zgodnych wersji bibliotek.
-
-## Publikacja
-
-Katalog `Kursy` jest przygotowany jako jeden zbiór materiałów do wspólnego
-repozytorium. Zagnieżdżone katalogi `.git` dawnych repozytoriów kursowych
-zostały usunięte; ich pliki robocze pozostają na miejscu.
-
-Przed publikacją usuń dane dostępowe Binance zapisane w
-`KURSPYTHON/RSI_MAX.py` i unieważnij lub zmień te klucze. Sprawdź również
-pozostałe źródła, dane, historię Git i prawa do materiałów kursowych.
-`.gitignore` nie usuwa sekretów z kodu ani plików już śledzonych przez Git.
